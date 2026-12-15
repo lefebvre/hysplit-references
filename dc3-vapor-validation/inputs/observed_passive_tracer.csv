@@ -1,0 +1,5 @@
+case,inflow_n_butane_ppbv,outflow_n_butane_ppbv,observed_depletion_pct,reported_uncertainty_pp
+oklahoma,1.548,0.691,55,12
+alabama,0.215,0.127,41,11
+colorado_june_6,0.308,0.299,3,53
+colorado_southern_june_22,0.194,0.154,21,11

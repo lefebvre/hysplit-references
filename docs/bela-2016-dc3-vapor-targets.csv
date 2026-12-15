@@ -1,0 +1,9 @@
+case,first_utc_date,last_utc_date,species,inflow_mean_species_to_n_butane,outflow_mean_species_to_n_butane,observed_scavenging_pct,reported_uncertainty_pp
+oklahoma,2012-05-29,2012-05-30,H2O2,1.627,0.236,86,4
+oklahoma,2012-05-29,2012-05-30,HNO3,0.412,0.054,87,17
+alabama,2012-05-21,2012-05-21,H2O2,4.603,1.552,66,8
+alabama,2012-05-21,2012-05-21,HNO3,5.797,1.448,75,7
+colorado_june_6,2012-06-06,2012-06-07,H2O2,13.241,0.412,97,3
+colorado_june_6,2012-06-06,2012-06-07,HNO3,2.677,0.232,91,21
+colorado_southern_june_22,2012-06-22,2012-06-23,H2O2,7.793,1.457,81,6
+colorado_southern_june_22,2012-06-22,2012-06-23,HNO3,1.703,0.087,95,12

@@ -1,0 +1,7 @@
+run,case,species,scavenging_pct,model_uncertainty_pp,outflow_gas_ppbv
+WRF-Chem no scavenging,oklahoma,H2O2,0,,1.480
+WRF-Chem no scavenging,oklahoma,HNO3,0,,0.364
+WRF-Chem R0,oklahoma,H2O2,80,12,0.303
+WRF-Chem R0,oklahoma,HNO3,87,14,0.048
+WRF-Chem R0.25,oklahoma,H2O2,100,1,0.007
+WRF-Chem R0.25,oklahoma,HNO3,89,12,0.042
