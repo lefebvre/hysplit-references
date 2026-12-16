@@ -24,6 +24,21 @@ Soil microbes are the dominant global sink for molecular H₂. Oxidation by OH a
 
 Field chambers at the California forest and desert sites returned H₂ deposition velocities of about 0.1–1 mm/s. A paired study in Japan reported 0.50–0.80 mm/s for H₂ and 0.03–0.06 mm/s for CH₄ over the same forest soil. Use these as site-specific comparisons. They do not supply a D₂ uptake rate. A prescribed HYSPLIT dry deposition velocity uses m/s. [Smith-Downey et al. (2008), Figure 3](smith-downey-2008-hydrogen-soil.pdf), [Yonemura et al. (2000)](https://doi.org/10.1029/1999JD901156), [NOAA deposition inputs](https://www.ready.noaa.gov/hysplitusersguide/S314.htm).
 
+#### H₂ soil uptake in the dry-deposition resistance scheme
+
+For a proposed H₂ parameterization, soil uptake belongs in the ground component of the surface resistance. Gas diffuses through air-filled pores and is consumed by soil microorganisms. The resistance model combines aerodynamic resistance, quasi-laminar resistance and effective surface resistance in series, so the total deposition velocity is `v_d = 1/(R_a + R_b + R_c)`. Use a soil-only conductance to define the ground resistance and compare the resulting total velocity with field measurements at the corresponding reference height. A measured net deposition velocity can also be prescribed directly in HYSPLIT for a site-specific sensitivity run. [Sportisse (2007), §2.1](https://www.ready.noaa.gov/documents/TutorialX/files/sportisse_2007.pdf), [NOAA HYSPLIT deposition definitions](https://www.ready.noaa.gov/hysplitusersguide/S314.htm).
+
+| Reference | Use for the H₂ soil sink |
+| --- | --- |
+| [Ehhalt and Rohrer (2009)](https://doi.org/10.1111/j.1600-0889.2009.00416.x) | Reviews the atmospheric H₂ budget and compiles soil uptake measurements across environments. |
+| [Popelier et al. (1985)](https://doi.org/10.1007/BF02197803) | Relates H₂ uptake to soil properties and microbial biomass, supporting variation in uptake capacity across soils. |
+| [Khdhiri et al. (2015)](https://doi.org/10.1016/j.soilbio.2015.02.030) | Identifies soil carbon content and the relative abundance of high-affinity H₂ oxidizers as predictors of uptake activity in the surveyed soils. |
+| [Smith-Downey et al. (2006)](https://doi.org/10.1029/2006GL026749) | Laboratory experiments constrain the temperature response and reduced uptake at both low and high soil moisture. |
+| [Yonemura et al. (2000a)](https://doi.org/10.1029/1999JD901156) | Field chambers provide site-specific deposition velocities over temperate arable and forest soils. |
+| [Yonemura et al. (2000b)](https://doi.org/10.3402/tellusb.v52i3.17075) | The soil model links deposition velocity to microbial consumption and gas diffusivity, including sensitivity to air-filled porosity. |
+| [Sportisse (2007)](https://doi.org/10.1016/j.atmosenv.2006.11.057) | Reviews the resistance framework for dry deposition of gases. |
+| [Smith-Downey et al. (2008)](smith-downey-2008-hydrogen-soil.pdf) | California chamber measurements and soil profiles constrain the combined effects of pore diffusion, dry surface layers and uptake across forest, desert and marsh sites. |
+
 ## Particle scavenging presets
 
 | Corpus scenario | Reference and use |

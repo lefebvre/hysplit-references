@@ -81,11 +81,19 @@ Publisher PDFs retrieved December 10, 2026, unless indicated. The research plan 
 | Paulot et al. (2024), NOAA H₂ observations and atmospheric sink budget | [PDF](docs/hydrogen-noaa-budget-2024.pdf) | [Original](https://doi.org/10.5194/acp-24-4217-2024) |
 | Tardito Chaudhri and Stevenson (2025), soil uptake of atmospheric H₂ | [PDF](docs/hydrogen-soil-deposition-2025.pdf) | [Original](https://doi.org/10.5194/acp-25-7369-2025) |
 | Smith-Downey et al. (2008), H₂ soil uptake in California field chambers | [PDF](docs/smith-downey-2008-hydrogen-soil.pdf) | [Caltech record](https://authors.library.caltech.edu/records/g524t-17t78) · [DOI](https://doi.org/10.1029/2008JG000701) |
-| Yonemura et al. (2000), paired H₂ and CH₄ chamber measurements | Publisher abstract | [DOI](https://doi.org/10.1029/1999JD901156) |
+| Yonemura et al. (2000), paired H₂ and CH₄ chamber measurements | [PDF](docs/yonemura-2000-uptake-by-soils.pdf) | [DOI](https://doi.org/10.1029/1999JD901156) |
+| Ehhalt and Rohrer (2009), tropospheric H₂ budget and soil sink review | [PDF](docs/ehhalt-rohrer-2009-hydrogen-cycle.pdf) | [DOI](https://doi.org/10.1111/j.1600-0889.2009.00416.x) |
+| Popelier et al. (1985), H₂ uptake and soil properties | [PDF](docs/popelier-soil-h2-uptake-in-relation-to-soil-properties-1985.pdf) | [DOI](https://doi.org/10.1007/BF02197803) |
+| Khdhiri et al. (2015), soil carbon and microbial predictors of H₂ uptake | [PDF](docs/khdhiri-2015-hydrogen-soil.pdf) | [DOI](https://doi.org/10.1016/j.soilbio.2015.02.030) · [Utrecht record](https://dspace.library.uu.nl/handle/1874/314573) |
+| Smith-Downey et al. (2006), laboratory H₂ uptake under varying soil moisture and temperature | [PDF](docs/smith-downey-2006-hydrogen-soil.pdf) | [DOI](https://doi.org/10.1029/2006GL026749) · [Caltech record](https://authors.library.caltech.edu/records/52rjj-m0a12) |
+| Yonemura et al. (2000), soil diffusion model for CO and H₂ uptake | — | [Open-access article](https://doi.org/10.3402/tellusb.v52i3.17075) |
+| Sportisse (2007), dry-deposition resistance framework | — | [DOI](https://doi.org/10.1016/j.atmosenv.2006.11.057) · [NOAA-hosted PDF](https://www.ready.noaa.gov/documents/TutorialX/files/sportisse_2007.pdf) |
 | IUPAC deuterium solubility in water, printed pp. 278–279, retrieved December 10, 2026 | [PDF extract](docs/nist-iupac-deuterium-water.pdf) | [NIST-hosted compilation](https://srdata.nist.gov/solubility/IUPAC/SDS-5-6/SDS-5-6.pdf#page=295) |
 | Nickford et al. (2024), bulk air–sea CO₂ flux and collocated observations | [PDF](docs/nickford-2024-air-sea-co2.pdf) | [DOI](https://doi.org/10.1029/2023JC020744) · [NOAA copy](https://repository.library.noaa.gov/view/noaa/68624/noaa_68624_DS1.pdf) |
 | Tuite et al. (2021), CalNex HONO source attribution and surface-reservoir treatment | [PDF](docs/calnex-2021-hono-surface-reservoir.pdf) | [DOI](https://doi.org/10.1029/2021JD034689) · [NOAA copy](https://repository.library.noaa.gov/view/noaa/40186/noaa_40186_DS1.pdf) |
 | Eugster et al. (2006), measured fog-water transfer to forest canopy | [PDF](docs/eugster-2006-fog-water-flux.pdf) | [DOI](https://doi.org/10.1016/j.agrformet.2006.07.008) · [USDA copy](https://data.fs.usda.gov/research/pubs/iitf/ja_iitf_2006_eugster001.pdf) |
+
+See [H₂ soil uptake in HYSPLIT’s dry-deposition resistance scheme](docs/material_loss_references.md#h₂-soil-uptake-in-the-dry-deposition-resistance-scheme) for how these studies support the soil sink.
 
 ## Stage 5 field evaluation
 
