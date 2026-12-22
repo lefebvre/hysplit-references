@@ -1,0 +1,24 @@
+{
+  "alabama": {
+    "name": "Northern Alabama, May 21, 2012",
+    "meteorology": "conus404_alabama_20120521.arl",
+    "start_utc": "2012-05-21T19:00:00",
+    "end_utc": "2012-05-21T23:00:00",
+    "release": {"start_utc": "2012-05-21T19:31:00", "minutes": 7, "lat": 35.72, "lon": -86.25, "msl_m": 1200},
+    "concentration_center": [35.6, -86.4],
+    "outflow_box": [35.40, 35.86, -86.68, -86.18],
+    "stage4_bounds": [-90.8, 33.0, -84.0, 37.6],
+    "station": "KHTX"
+  },
+  "colorado_june_6": {
+    "name": "Northeastern Colorado, June 6–7, 2012",
+    "meteorology": "conus404_colorado_20120606_07.arl",
+    "start_utc": "2012-06-06T21:00:00",
+    "end_utc": "2012-06-07T02:00:00",
+    "release": {"start_utc": "2012-06-06T22:14:00", "minutes": 11, "lat": 40.29, "lon": -103.77, "msl_m": 1700},
+    "concentration_center": [40.55, -103.6],
+    "outflow_box": [40.47, 41.12, -103.89, -102.45],
+    "stage4_bounds": [-106.4, 38.2, -100.4, 42.8],
+    "station": "KFTG"
+  }
+}

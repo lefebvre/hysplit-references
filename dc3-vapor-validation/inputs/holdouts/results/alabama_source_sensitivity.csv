@@ -1,0 +1,4 @@
+case,mode,regional_outflow_depletion_pct,max_height_msl_m,max_during_window_msl_m,outflow_snapshots,altitude_hits,box_and_altitude_hits,final_h2o2_g,final_nbut_g
+alabama,central,,11606.5615234375,10415.220703125,24,8,0,1.000000042564352,1.000000042564352
+alabama,west,,10225.208984375,6261.939453125,24,0,0,1.000000042564352,1.000000042564352
+alabama,east,,12039.23046875,9269.388671875,24,0,0,1.000000042564352,1.000000042564352

@@ -113,7 +113,7 @@ Retrieved December 14, 2026. The [Stage 5 report](../hysplit/document/material_l
 
 ## Highly soluble vapour scavenging
 
-The [DC3 vapour validation case](dc3-vapor-validation/README.md) contains the aircraft sampling windows, NASA file manifest, Oklahoma precipitation grids, and scripts for measurement, scoring and plotting. The [HYSPLIT benchmark notes](../hysplit/document/material_loss_vapor_validation.md) document why the gas and particle comparisons use different model branches. The publications below were retrieved December 15, 2026.
+The [DC3 vapour validation case](dc3-vapor-validation/README.md) contains the aircraft sampling windows, NASA file manifest, Oklahoma precipitation grids, and scripts for measurement, scoring and plotting. The [HYSPLIT benchmark notes](../hysplit/document/material_loss_vapor_validation.md) document why the gas and particle comparisons use different model branches. The [Oklahoma 1 km WRF replay references](docs/dc3-oklahoma-wrf-references.md) document the WRF archive, radar timing comparisons, NOAA conversion and sampling sources. The publications below were retrieved December 15, 2026. The [Alabama and Colorado holdouts](dc3-vapor-validation/inputs/holdouts/README.md) include the case-specific sources and baseline results.
 
 | Reference | Local copy | Source |
 | --- | --- | --- |

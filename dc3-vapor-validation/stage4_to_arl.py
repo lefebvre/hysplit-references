@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert the Oklahoma Stage IV data to HYSPLIT KWET=2 precipitation inputs."""
+"""Convert hourly Stage IV data to HYSPLIT KWET=2 precipitation inputs."""
 
 import argparse
 from collections import defaultdict
@@ -18,15 +18,10 @@ from pyproj import Proj
 
 
 HERE = Path(__file__).resolve().parent
-WEST, SOUTH = -106.0, 30.0
 STEP = 0.04
-NX, NY = 426, 301
+OKLAHOMA_BOUNDS = (-106.0, 30.0, -89.0, 42.0)
 HALF_HOUR = timedelta(minutes=30)
 HOUR = timedelta(hours=1)
-CONFIG = (
-    SOUTH + STEP * (NY - 1), (WEST + STEP * (NX - 1)) % 360,
-    STEP, STEP, 0.0, 0.0, 0.0, 1.0, 1.0, SOUTH, WEST % 360, 0.0,
-)
 RAIN_CONFIG = "./\nST4\n.arl\nTPP1\n0.01666667\n"
 
 
@@ -61,7 +56,8 @@ def read_hour(path, end, target_lon, target_lat):
 
 
 def verify_records(path, snapshots):
-    record_length = NX * NY + 50
+    ny, nx = snapshots[0][1].shape
+    record_length = nx * ny + 50
     worst = 0.0
     with path.open("rb") as stream:
         for timestamp, original in snapshots:
@@ -76,7 +72,7 @@ def verify_records(path, snapshots):
             exponent = int(field[18:22])
             precision = float(field[22:36])
             first = float(field[36:50])
-            increments = np.frombuffer(field[50:], dtype=np.uint8).astype(np.float64).reshape(NY, NX)
+            increments = np.frombuffer(field[50:], dtype=np.uint8).astype(np.float64).reshape(ny, nx)
             increments = np.ldexp(increments - 127.0, exponent - 7)
             decoded = np.cumsum(increments, axis=1)
             decoded += (first + np.r_[0.0, np.cumsum(increments[:-1, 0])])[:, None]
@@ -96,9 +92,17 @@ def main():
     parser.add_argument("source", type=Path, help="directory with Stage IV GRIBs and manifest.csv")
     parser.add_argument("output", type=Path, help="new directory for the daily ARL files and raindata.txt")
     parser.add_argument("--hysplit", required=True, type=Path, help="checkout with library/libhysplit.a built")
+    parser.add_argument("--bounds", nargs=4, type=float, metavar=("WEST", "SOUTH", "EAST", "NORTH"),
+                        default=OKLAHOMA_BOUNDS, help="output grid edges in degrees, aligned to 0.04 degree")
     args = parser.parse_args()
 
-    target_lon, target_lat = np.meshgrid(WEST + STEP * np.arange(NX), SOUTH + STEP * np.arange(NY))
+    west, south, east, north = args.bounds
+    intervals = ((east-west)/STEP, (north-south)/STEP)
+    if not all(np.isfinite(v) and v >= 1 and np.isclose(v, round(v)) for v in intervals):
+        parser.error("bounds must enclose a positive number of 0.04-degree steps")
+    nx, ny = (round(v)+1 for v in intervals)
+    config = (north, east % 360, STEP, STEP, 0.0, 0.0, 0.0, 1.0, 1.0, south, west % 360, 0.0)
+    target_lon, target_lat = np.meshgrid(west + STEP * np.arange(nx), south + STEP * np.arange(ny))
     daily = defaultdict(list)
     previous = None
     with (args.source / "manifest.csv").open(newline="") as manifest:
@@ -128,8 +132,8 @@ def main():
         cfg = work / "STAGE4.CFG"
         cfg.write_text(" " * 20 + "ST4 \n" +
                        "".join(f"{number:24d}\n" for number in (1, 1)) +
-                       "".join(f"{value:30.4f}\n" for value in CONFIG) +
-                       "".join(f"{number:24d}\n" for number in (NX, NY, 1)) +
+                       "".join(f"{value:30.4f}\n" for value in config) +
+                       "".join(f"{number:24d}\n" for number in (nx, ny, 1)) +
                        f"{1.0:26.4f}{1:3d} TPP1\n")
         for date, snapshots in daily.items():
             data = work / "fields.bin"

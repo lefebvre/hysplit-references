@@ -1,0 +1,7 @@
+case,scan_start_utc,model_utc,radar_pixels_ge_35dbz,model_pixels_ge_35dbz,overlap_pixels_ge_35dbz
+alabama,2012-05-21T20:10:11Z,2012-05-21T20:00:00Z,143,99,1
+alabama,2012-05-21T20:52:37Z,2012-05-21T21:00:00Z,183,179,18
+alabama,2012-05-21T21:16:13Z,2012-05-21T21:00:00Z,217,179,25
+colorado_june_6,2012-06-06T22:13:17Z,2012-06-06T22:00:00Z,228,61,0
+colorado_june_6,2012-06-06T23:55:02Z,2012-06-07T00:00:00Z,342,183,0
+colorado_june_6,2012-06-07T00:08:54Z,2012-06-07T00:00:00Z,361,183,0
